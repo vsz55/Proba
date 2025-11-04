@@ -1,0 +1,44 @@
+
+aside {
+    width: 30%;
+    padding-left: 15px;
+    margin-left: 15px;
+    float: right;
+    font-style: italic;
+    background-color: lightgray;
+}
+header {
+  background-color: #666;
+  padding: 30px;
+  text-align: center;
+  font-size: 55px;
+  color: white;
+}
+
+nav {
+  float: left;
+  width: 13%;
+  height: 50px;
+  background: #ccc;
+  padding: 20px;
+}
+footer {
+  background-color: #3910cf;
+  padding: 10px;
+  text-align: center;
+  color: rgb(235, 13, 13);
+}
+#nsz{
+    background-color: #777;
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
+
+.hd{
+background-color: #cf0e0e;
+  padding: 30px;
+  text-align: center;
+  font-size: 25px;
+  color: white;
+}
